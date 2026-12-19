@@ -63,11 +63,11 @@ drkg-drug-repurposing/
 └── README.md             # Project documentation
 ```
 
-##Requirements
+## Requirements
 _Python 3.x
 _numpy, pandas, scikit-learn, matplotlib, requests
 
-##Data Source
+## Data Source
 
 This project uses the Drug Repurposing Knowledge Graph (DRKG) (~5.87M triplets).
 Please download the DRKG dataset separately from its official source before running DRKG_Baseline.ipynb.
