@@ -56,7 +56,18 @@ Consequently, macro-averaged `MAP`, `MRR`, and `NDCG@K` should be interpreted al
 
 ## Repository Structure
 
-```text
+
+```
 drkg-drug-repurposing/
 ├── DRKG_Baseline.ipynb   # Main Colab notebook: feature engineering, modeling, & ranking evaluation
 └── README.md             # Project documentation
+```
+
+##Requirements
+_Python 3.x
+_numpy, pandas, scikit-learn, matplotlib, requests
+
+##Data Source
+
+This project uses the Drug Repurposing Knowledge Graph (DRKG) (~5.87M triplets).
+Please download the DRKG dataset separately from its official source before running DRKG_Baseline.ipynb.
